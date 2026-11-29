@@ -18,6 +18,5 @@ Database and infrastructure leader in Houston. I manage a team of 20 DBAs and cl
 - **EKS on Terraform series:** deploy an EKS cluster and its common add-ons with Terraform
   - [EKS-Terraform](https://github.com/SM4527/EKS-Terraform): the base cluster
   - [EKS-Nginx-Ingress](https://github.com/SM4527/EKS-Nginx-Ingress) · [EKS-Jenkins](https://github.com/SM4527/EKS-Jenkins) · [EKS-Prometheus-Grafana](https://github.com/SM4527/EKS-Prometheus-Grafana) · [EKS-Cluster-Autoscaler](https://github.com/SM4527/EKS-Cluster-Autoscaler)
-- **[prelegal](https://github.com/SM4527/prelegal):** a full-stack app with an AI assistant that drafts common legal agreements from a chat
 
 **Connect:** [LinkedIn](https://www.linkedin.com/in/siva-tech-leader)
